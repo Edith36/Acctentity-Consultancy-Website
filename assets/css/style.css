@@ -271,4 +271,9 @@ footer{padding-bottom:84px}
 .review p{padding-top:34px;margin:0 0 18px;max-width:none;font-family:var(--h);font-style:italic;font-size:1.1rem;line-height:1.55;color:var(--tx)}
 .review figcaption{font-size:.93rem;color:var(--mu)}.review figcaption b{display:block;color:var(--tx)}
 .review .stars{display:flex;gap:3px;font-size:1.2rem;line-height:1;color:var(--o);margin:0 0 14px}
-.review .stars .off{color:var(--ln)}
+.review .stars .off{color:var(--ln)}/* Logo strip inside footer */
+.foot-logos{padding-bottom:36px;margin-bottom:36px;border-bottom:1px solid #3a3a3a}
+.foot-logos h3{margin:0 0 18px;text-align:center}
+.foot-logos .logo-strip{margin-top:0}
+.foot-logos .lg{width:150px;height:72px;padding:12px 16px;border:0}
+@media (max-width:520px){.foot-logos .lg{width:130px;height:62px}}
