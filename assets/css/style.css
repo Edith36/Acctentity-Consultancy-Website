@@ -218,3 +218,49 @@ footer{padding-bottom:84px}
 .posts a span::after{content:" \2192"}
 .posts a:hover span{text-decoration:underline}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .posts a span{color:var(--o)}}
+
+/* ===== Inner pages: own layout, separate from the home page ===== */
+.ph-split{background:var(--soft);color:var(--tx);padding:72px 0;border-bottom:5px solid var(--o)}
+.ph-split .w{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.ph-split p{color:var(--mu)}.ph-split .tag{color:var(--tx)}.ph-split h1{max-width:none}
+.hcard{background:var(--bg);border:1px solid var(--ln);border-top:5px solid var(--o);border-radius:6px;padding:26px}
+.hcard b{font:700 1.25rem var(--h);display:block;margin-bottom:8px}
+.hcard p{font-size:.95rem;margin:0}
+.hcard ul{list-style:none;padding:0;margin:16px 0 0}.hcard li{padding:9px 0;border-top:1px solid var(--ln);font-size:.95rem}
+.hcard a{font-weight:700;text-decoration:none;color:var(--od)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hcard a{color:var(--o)}}
+
+/* numbered list instead of boxed cards */
+.tiles.rows{counter-reset:t;gap:0 56px;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+.tiles.rows .tile{background:transparent;border:0;border-bottom:1px solid var(--ln);border-radius:0;padding:20px 0 20px 60px;position:relative}
+.tiles.rows .tile::before{counter-increment:t;content:counter(t,decimal-leading-zero);position:absolute;left:0;top:18px;font:800 1.4rem var(--h);color:var(--o)}
+
+/* service categories as rows */
+.grid.cats{grid-template-columns:1fr;gap:0}
+.cats .svc{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start;background:transparent;border:0;border-top:1px solid var(--ln);border-radius:0;padding:26px 0}
+.cats .svc:hover{transform:none;box-shadow:none}
+.cats .svc h3{margin:0;font-size:1.3rem}
+.cats .svc ul{columns:2;margin:0}
+@media (max-width:700px){.cats .svc{grid-template-columns:1fr;gap:10px}.cats .svc ul{columns:1}}
+
+/* Services page */
+.pillbar{position:sticky;top:73px;z-index:10;background:var(--bg);border-bottom:1px solid var(--ln)}
+.pills{display:flex;gap:10px;padding:12px 0;overflow-x:auto;scrollbar-width:none}
+.pills a{flex:none;border:1px solid var(--ln);border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:700;font-size:.93rem;color:var(--tx)}
+.pills a:hover{border-color:var(--o);color:var(--od)}
+.zig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0;border-bottom:1px solid var(--ln);scroll-margin-top:150px}
+.zig:last-child{border-bottom:0}
+.zig:nth-child(even) .zig-img{order:2}
+.zig .photo{margin:0}
+.zig .num{font:800 3rem/1 var(--h);color:var(--o);margin-bottom:6px}
+.zig h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.zig .chk{columns:1;margin:10px 0 24px}
+@media (max-width:900px){.ph-split .w{grid-template-columns:1fr;gap:28px}.ph-split{padding:48px 0}.zig{grid-template-columns:1fr;gap:24px;padding:40px 0}.zig:nth-child(even) .zig-img{order:0}}
+
+/* Client reviews (About page) */
+.reviews{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));margin-top:32px}
+.review{background:var(--bg);border:1px solid var(--ln);border-top:5px solid var(--o);border-radius:6px;padding:28px;margin:0;position:relative}
+.review::before{content:"\201C";font:800 4rem/1 var(--h);color:var(--o);position:absolute;top:8px;left:22px}
+.review blockquote{margin:0}
+.review p{padding-top:34px;margin:0 0 18px;max-width:none;font-family:var(--h);font-style:italic;font-size:1.1rem;line-height:1.55;color:var(--tx)}
+.review figcaption{font-size:.93rem;color:var(--mu)}.review figcaption b{display:block;color:var(--tx)}
