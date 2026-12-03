@@ -5,7 +5,7 @@ if(cf){cf.onsubmit=function(e){e.preventDefault();var f=e.target,t='Hello Accten
 
 // Logo strip in the footer (shows on every page)
 (function () {
-  var logoFolder = 'assets/css/img/';
+  var logoFolder = 'assets/img/';
   var logos = [
     { name: 'Zoho Books', file: 'zoho-books.png' },
     { name: 'Xero', file: 'xero.png' },
