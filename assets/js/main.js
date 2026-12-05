@@ -46,13 +46,21 @@ if(cf){cf.onsubmit=function(e){e.preventDefault();var f=e.target,t='Hello Accten
   var grid = document.querySelector('footer .g');
   if (!grid || !grid.firstElementChild) return;
   var first = grid.firstElementChild;
+
+  var st = document.createElement('style');
+  st.textContent =
+    'footer .g>div:first-child{position:relative}' +
+    '.foot-brand{display:flex;align-items:center;justify-content:center;width:150px;height:150px;border-radius:50%;background:#fff;margin-bottom:22px;box-shadow:0 8px 22px rgba(0,0,0,.35)}' +
+    '.foot-brand img{display:block;width:104px;height:auto}' +
+    '@media (min-width:1700px){.foot-brand{position:absolute;right:calc(100% + 48px);top:0;width:190px;height:190px;margin:0}.foot-brand img{width:136px}}' +
+    '@media (max-width:520px){.foot-brand{width:120px;height:120px}.foot-brand img{width:84px}}';
+  document.head.appendChild(st);
+
   var a = document.createElement('a');
   a.className = 'foot-brand'; a.href = 'index.html';
   a.setAttribute('aria-label', 'Acctentity Consultancy home');
-  a.style.cssText = 'display:inline-block;background:#fff;padding:10px 16px;border-radius:12px;margin-bottom:18px;box-shadow:0 6px 16px rgba(0,0,0,.25)';
   var img = document.createElement('img');
   img.src = 'assets/img/logo.png'; img.alt = 'Acctentity Consultancy';
-  img.style.cssText = 'display:block;height:46px;width:auto;max-width:100%';
   a.appendChild(img);
   first.insertBefore(a, first.firstChild);
 })();
