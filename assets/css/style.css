@@ -281,8 +281,7 @@ footer{padding-bottom:84px}
 .logo-strip:hover .logo-track{animation-play-state:paused}
 .logo-group{display:flex;flex-wrap:nowrap;flex:none}
 .lg{flex:none;width:150px;height:72px;margin-right:18px;padding:12px 16px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;overflow:hidden}
-.lg img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .2s,opacity .2s}
-.lg:hover img{filter:none;opacity:1}
+.lg img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
 @keyframes logoscroll{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){
 .logo-strip{-webkit-mask-image:none;mask-image:none}
