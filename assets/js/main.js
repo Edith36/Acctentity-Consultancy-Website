@@ -40,3 +40,16 @@ if(cf){cf.onsubmit=function(e){e.preventDefault();var f=e.target,t='Hello Accten
   strip.appendChild(track); wrap.appendChild(h); wrap.appendChild(strip);
   grid.parentNode.insertBefore(wrap, grid);
 })();
+
+// Company logo at the top-left of the footer (shows on every page)
+(function () {
+  var first = document.querySelector('footer .g > div:first-child');
+  if (!first) return;
+  var a = document.createElement('a');
+  a.className = 'foot-brand'; a.href = 'index.html';
+  a.setAttribute('aria-label', 'Acctentity Consultancy home');
+  var img = document.createElement('img');
+  img.src = 'assets/img/logo.png'; img.alt = 'Acctentity Consultancy';
+  a.appendChild(img);
+  first.insertBefore(a, first.firstChild);
+})();

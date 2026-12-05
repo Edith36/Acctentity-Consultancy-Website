@@ -289,3 +289,7 @@ footer{padding-bottom:84px}
 .logo-group{flex-wrap:wrap}
 .logo-group[aria-hidden="true"]{display:none}}
 @media (max-width:520px){.lg{width:120px;height:60px}}
+/* Company logo in footer */
+.foot-brand{display:inline-block;background:#fff;padding:10px 16px;border-radius:12px;margin-bottom:18px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.foot-brand img{display:block;height:46px;width:auto}
+@media (max-width:520px){.foot-brand img{height:40px}}
