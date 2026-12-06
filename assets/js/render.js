@@ -28,7 +28,7 @@ export function render(body) {
     if (isHeading(line)) {
       const level = line.startsWith('###') ? 3 : 2;
       const text = line.replace(/^#+\s+/, '').trim();
-      let id = slugify(text) || 'section';
+      let id = slugify(text) || 'section';  
       for (let n = 2; ids.has(id); n++) id = `${slugify(text) || 'section'}-${n}`;
       ids.add(id);
       if (level === 2) toc.push({ id, text });
