@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--o);outline-offset:3
 header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--ln);padding-top:env(safe-area-inset-top,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) header{background:#fff}}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav img{height:52px;display:block}
+.nav img{height:42px;width:auto;max-width:170px;display:block}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-weight:500;color:#2A2A2A;font-size:.97rem}.nav ul a:hover{color:var(--o)}
 .nav .btn{padding:10px 20px;font-size:.93rem}
@@ -289,7 +289,8 @@ footer{padding-bottom:84px}
 .logo-group{flex-wrap:wrap}
 .logo-group[aria-hidden="true"]{display:none}}
 @media (max-width:520px){.lg{width:120px;height:60px}}
-/* Company logo in footer */
-.foot-brand{display:inline-block;background:#fff;padding:10px 16px;border-radius:12px;margin-bottom:18px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
-.foot-brand img{display:block;height:46px;width:auto}
-@media (max-width:520px){.foot-brand img{height:40px}}
+
+/* Company logo in footer: size (layout is added by main.js) */
+.foot-brand{width:120px!important;height:120px!important;padding:0!important}
+.foot-brand img{width:84px!important;height:auto!important}
+@media (min-width:1700px){.foot-brand{width:150px!important;height:150px!important}.foot-brand img{width:106px!important}}
